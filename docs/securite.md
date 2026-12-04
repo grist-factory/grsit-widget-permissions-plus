@@ -1,6 +1,6 @@
 # Sécurité : ce que le widget lit, écrit, garde et laisse sortir
 
-> Les essais et scripts nommés ici (`test/…`, `outils/…`) ne sont pas dans ce dépôt : ils vivent dans le dépôt de développement.
+> Les essais et scripts nommés ici (`test/…`, `outils/…`) ne sont pas dans ce dépôt : ils servent au développement du widget et ne sont pas publiés.
 
 ## Pourquoi l'accès Complet, ce qui est lu et écrit
 

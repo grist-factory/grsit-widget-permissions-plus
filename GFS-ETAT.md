@@ -1,6 +1,6 @@
 # État pour GFS (Grist Factory Suite)
 
-> Les essais et scripts nommés ici (`test/…`, `outils/…`) ne sont pas dans ce dépôt : ils vivent dans le dépôt de développement.
+> Les essais et scripts nommés ici (`test/…`, `outils/…`) ne sont pas dans ce dépôt : ils servent au développement du widget et ne sont pas publiés.
 
 Widget autonome pour l'instant ; son intégration à GFS viendra plus tard.
 
